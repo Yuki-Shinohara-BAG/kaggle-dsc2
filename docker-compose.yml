@@ -1,6 +1,7 @@
 # version行を削除（obsoleteの警告を解消）
 services:
   app:
+    container_name: kaggledsc-2-YukiShinohara
     build:
       context: .
       dockerfile: Dockerfile  # docker/Dockerfile から Dockerfile に変更
