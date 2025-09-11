@@ -148,4 +148,4 @@ $$\text{LogLoss} = -\frac{1}{N} \sum_{i=1}^{N} \sum_{j=1}^{C} y_{ij} \log(p_{ij}
 
 **first_EDA.ipynbの作成・提出**
 - 簡単なEDAを行いLightGBMで学習・予測するノートブックを作成
-- 
+- trainデータ全体に対するスコア：0.5535
