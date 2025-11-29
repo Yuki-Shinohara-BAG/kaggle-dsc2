@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/check_gpu.py
+src/docker_uv_template.egg-info/PKG-INFO
+src/docker_uv_template.egg-info/SOURCES.txt
+src/docker_uv_template.egg-info/dependency_links.txt
+src/docker_uv_template.egg-info/requires.txt
+src/docker_uv_template.egg-info/top_level.txt

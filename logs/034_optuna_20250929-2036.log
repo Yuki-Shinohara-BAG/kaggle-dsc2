@@ -1,0 +1,688 @@
+nohup: ignoring input
+Input Notebook:  notebooks/034_optuna.ipynb
+Output Notebook: runs/034_optuna_20250929-2036.ipynb
+Working directory: notebooks
+Executing:   0%|          | 0/16 [00:00<?, ?cell/s]Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+ライブラリのインポート完了
+
+Ending Cell 1------------------------------------------
+Executing:   6%|▋         | 1/16 [00:01<00:24,  1.67s/cell]Executing Cell 2---------------------------------------
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+✅ Seed set to 42
+
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+✅ Output directories created: ../outputs/034_optuna
+
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+
+============================================================
+📁 Loading Features
+============================================================
+✅ Loaded selected_features: 37 features
+✅ Loaded bert_full_genre_features: 768 features
+
+
+✅ Total features loaded: 805
+   Train shape: (32247, 805)
+   Test shape: (8062, 805)
+
+Categorical features: ['genre', 'noveltype']
+
+Ending Cell 5------------------------------------------
+Executing:  31%|███▏      | 5/16 [00:02<00:04,  2.57cell/s]Executing Cell 6---------------------------------------
+
+Target distribution:
+  Class 0: 18,298 (56.74%)
+  Class 1: 9,919 (30.76%)
+  Class 2: 2,402 (7.45%)
+  Class 3: 1,139 (3.53%)
+  Class 4: 489 (1.52%)
+
+Ending Cell 6------------------------------------------
+Executing:  38%|███▊      | 6/16 [00:02<00:03,  2.63cell/s]Executing Cell 7---------------------------------------
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+[I 2025-09-29 20:36:26,470] A new study created in memory with name: 034_optuna_optimization
+
+
+============================================================
+🔍 Starting Optuna Hyperparameter Optimization (GPU)
+============================================================
+
+  0%|          | 0/100 [00:00<?, ?it/s]
+[I 2025-09-29 20:39:17,684] Trial 0 finished with value: 0.546600346989994 and parameters: {'eta': 0.03574712922600244, 'max_depth': 10, 'min_child_weight': 7.587945476302646, 'subsample': 0.7993292420985183, 'colsample_bytree': 0.5780093202212182, 'colsample_bylevel': 0.5779972601681014, 'colsample_bynode': 0.5290418060840998, 'gamma': 4.330880728874676, 'alpha': 0.002570603566117598, 'lambda': 0.023585940584142682, 'max_delta_step': 0, 'sampling_method': 'uniform'}. Best is trial 0 with value: 0.546600346989994.
+
+[I 2025-09-29 20:40:46,861] Trial 1 finished with value: 0.5437545952290681 and parameters: {'eta': 0.020589728197687916, 'max_depth': 4, 'min_child_weight': 2.650640588680904, 'subsample': 0.6521211214797689, 'colsample_bytree': 0.762378215816119, 'colsample_bylevel': 0.7159725093210578, 'colsample_bynode': 0.645614570099021, 'gamma': 3.0592644736118975, 'alpha': 1.8007140198129195e-07, 'lambda': 4.258943089524393e-06, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5998368910791798}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:41:48,970] Trial 2 finished with value: 0.547135587528585 and parameters: {'eta': 0.05748924681991978, 'max_depth': 7, 'min_child_weight': 1.4180537144799796, 'subsample': 0.8037724259507192, 'colsample_bytree': 0.5852620618436457, 'colsample_bylevel': 0.5325257964926398, 'colsample_bynode': 0.9744427686266666, 'gamma': 4.828160165372797, 'alpha': 0.18861495878553936, 'lambda': 5.514725787121931e-06, 'max_delta_step': 1, 'sampling_method': 'uniform'}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:44:17,076] Trial 3 finished with value: 0.5446912624127938 and parameters: {'eta': 0.015144860262751412, 'max_depth': 6, 'min_child_weight': 1.3094966900369656, 'subsample': 0.954660201039391, 'colsample_bytree': 0.6293899908000085, 'colsample_bylevel': 0.831261142176991, 'colsample_bynode': 0.6558555380447055, 'gamma': 2.600340105889054, 'alpha': 0.0008325158565947976, 'lambda': 4.609885087947832e-07, 'max_delta_step': 10, 'sampling_method': 'gradient_based', 'subsample_gb': 0.9474136752138245}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:46:19,682] Trial 4 finished with value: 0.5617482502012503 and parameters: {'eta': 0.0764136186923332, 'max_depth': 10, 'min_child_weight': 1.7964325184672756, 'subsample': 0.5979914312095727, 'colsample_bytree': 0.522613644455269, 'colsample_bylevel': 0.6626651653816322, 'colsample_bynode': 0.6943386448447411, 'gamma': 1.3567451588694794, 'alpha': 0.28749982347407854, 'lambda': 1.6247252885719427e-05, 'max_delta_step': 3, 'sampling_method': 'uniform'}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:46:36,900] Trial 5 finished with value: 0.5469377984062896 and parameters: {'eta': 0.1530883741573138, 'max_depth': 3, 'min_child_weight': 9.881982429404655, 'subsample': 0.8861223846483287, 'colsample_bytree': 0.5993578407670862, 'colsample_bylevel': 0.5027610585618012, 'colsample_bynode': 0.9077307142274171, 'gamma': 3.534286719238086, 'alpha': 0.03639690979811287, 'lambda': 0.08738424135626986, 'max_delta_step': 0, 'sampling_method': 'uniform'}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:46:55,605] Trial 6 finished with value: 0.5533359409278328 and parameters: {'eta': 0.18832519048593593, 'max_depth': 7, 'min_child_weight': 3.9780822236738427, 'subsample': 0.5317791751430119, 'colsample_bytree': 0.6554911608578311, 'colsample_bylevel': 0.6625916610133735, 'colsample_bynode': 0.864803089169032, 'gamma': 3.1877873567760657, 'alpha': 0.9658611176861268, 'lambda': 0.0001778010520878397, 'max_delta_step': 1, 'sampling_method': 'gradient_based', 'subsample_gb': 0.7806385987847482}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:47:23,014] Trial 7 finished with value: 0.5504222144030402 and parameters: {'eta': 0.13766134492174428, 'max_depth': 6, 'min_child_weight': 5.704595464437946, 'subsample': 0.7137705091792748, 'colsample_bytree': 0.5127095633720475, 'colsample_bylevel': 0.5539457134966522, 'colsample_bynode': 0.5157145928433671, 'gamma': 3.182052056318902, 'alpha': 6.748446817464346e-06, 'lambda': 0.0003776906385115029, 'max_delta_step': 9, 'sampling_method': 'gradient_based', 'subsample_gb': 0.8777755692715243}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:48:19,437] Trial 8 finished with value: 0.5512741788217019 and parameters: {'eta': 0.021775224101934068, 'max_depth': 3, 'min_child_weight': 3.6077630762239123, 'subsample': 0.5806106436270022, 'colsample_bytree': 0.9648488261712865, 'colsample_bylevel': 0.9040601897822085, 'colsample_bynode': 0.8167018782552118, 'gamma': 4.357302950938589, 'alpha': 0.1710207048797339, 'lambda': 4.776728196949699e-07, 'max_delta_step': 9, 'sampling_method': 'gradient_based', 'subsample_gb': 0.9480456499617467}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:49:27,620] Trial 9 finished with value: 0.5445597969915313 and parameters: {'eta': 0.02949372944095386, 'max_depth': 3, 'min_child_weight': 3.051416462877475, 'subsample': 0.7135538943131281, 'colsample_bytree': 0.9090073829612466, 'colsample_bylevel': 0.9303652916281717, 'colsample_bynode': 0.5034760652655954, 'gamma': 2.553736512887829, 'alpha': 5.710827318268536e-05, 'lambda': 9.97631823424101e-07, 'max_delta_step': 1, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6616014660103776}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:50:46,616] Trial 10 finished with value: 0.5508864650523618 and parameters: {'eta': 0.05838706626832953, 'max_depth': 8, 'min_child_weight': 4.272666421413646, 'subsample': 0.9858910413604803, 'colsample_bytree': 0.9812236474710556, 'colsample_bylevel': 0.6258911479126821, 'colsample_bynode': 0.7486242529461927, 'gamma': 1.5043915490838482, 'alpha': 3.660702614351293e-06, 'lambda': 2.147744058054667e-08, 'max_delta_step': 6, 'sampling_method': 'uniform'}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:53:55,114] Trial 11 finished with value: 0.5495514673020965 and parameters: {'eta': 0.025798509464504106, 'max_depth': 10, 'min_child_weight': 3.1560570160027517, 'subsample': 0.5724474360456115, 'colsample_bytree': 0.7447263801387816, 'colsample_bylevel': 0.9928252270553004, 'colsample_bynode': 0.6210276357557503, 'gamma': 3.360677737029393, 'alpha': 0.07154454696139187, 'lambda': 1.3763785504379889e-06, 'max_delta_step': 8, 'sampling_method': 'gradient_based', 'subsample_gb': 0.8167648553804474}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:54:32,964] Trial 12 finished with value: 0.5450440596316458 and parameters: {'eta': 0.06185918211556436, 'max_depth': 3, 'min_child_weight': 8.51772246030314, 'subsample': 0.6603900324858679, 'colsample_bytree': 0.5932592551999272, 'colsample_bylevel': 0.520387570777382, 'colsample_bynode': 0.795446471594121, 'gamma': 3.3878218092114123, 'alpha': 1.4102316596654226e-08, 'lambda': 0.0004062913017826356, 'max_delta_step': 2, 'sampling_method': 'uniform'}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:55:03,519] Trial 13 finished with value: 0.5498191874492749 and parameters: {'eta': 0.10485733570643786, 'max_depth': 6, 'min_child_weight': 9.43056989863061, 'subsample': 0.5687604720729966, 'colsample_bytree': 0.6705331755251293, 'colsample_bylevel': 0.5567367606202945, 'colsample_bynode': 0.9623468091392814, 'gamma': 4.386696766904905, 'alpha': 2.0964024058758635e-06, 'lambda': 0.008706756810730947, 'max_delta_step': 8, 'sampling_method': 'uniform'}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 20:56:35,346] Trial 14 finished with value: 0.5438730313993266 and parameters: {'eta': 0.02276382086652691, 'max_depth': 3, 'min_child_weight': 9.074941821579941, 'subsample': 0.9502090285816652, 'colsample_bytree': 0.816550728636634, 'colsample_bylevel': 0.6695148955243504, 'colsample_bynode': 0.6746047873063304, 'gamma': 3.629778394351197, 'alpha': 1.1857478328321251, 'lambda': 0.9633360624447911, 'max_delta_step': 8, 'sampling_method': 'uniform'}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 21:04:08,483] Trial 15 finished with value: 0.5543849998449357 and parameters: {'eta': 0.017327871113349956, 'max_depth': 10, 'min_child_weight': 6.457861536936309, 'subsample': 0.5045985258083148, 'colsample_bytree': 0.5507357714330161, 'colsample_bylevel': 0.8317508845540279, 'colsample_bynode': 0.5025307919231093, 'gamma': 0.8040402570874933, 'alpha': 0.0008681686601996979, 'lambda': 0.01686773538090171, 'max_delta_step': 7, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6186245437484}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 21:06:20,513] Trial 16 finished with value: 0.5461776734230928 and parameters: {'eta': 0.030245085073501415, 'max_depth': 8, 'min_child_weight': 6.846696091424932, 'subsample': 0.924611705247089, 'colsample_bytree': 0.8288064461501716, 'colsample_bylevel': 0.7841543016677358, 'colsample_bynode': 0.5468373839140462, 'gamma': 1.8385790152971677, 'alpha': 2.4368079851853013e-06, 'lambda': 1.5700258045094183e-06, 'max_delta_step': 10, 'sampling_method': 'gradient_based', 'subsample_gb': 0.8155693129986314}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 21:06:56,761] Trial 17 finished with value: 0.5656333088721452 and parameters: {'eta': 0.1492906709779314, 'max_depth': 7, 'min_child_weight': 6.192134961637232, 'subsample': 0.746258846909432, 'colsample_bytree': 0.5976214938990223, 'colsample_bylevel': 0.8612260576307527, 'colsample_bynode': 0.6403861812204279, 'gamma': 0.1215798321572692, 'alpha': 0.006445411701103587, 'lambda': 3.926414226888425e-07, 'max_delta_step': 10, 'sampling_method': 'uniform'}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 21:08:00,502] Trial 18 finished with value: 0.5466516330633585 and parameters: {'eta': 0.03521837259304686, 'max_depth': 3, 'min_child_weight': 9.354867063289529, 'subsample': 0.7140920741586572, 'colsample_bytree': 0.9833274095218347, 'colsample_bylevel': 0.9818099885446264, 'colsample_bynode': 0.92650472773368, 'gamma': 1.4722444603479286, 'alpha': 2.92334153716481e-05, 'lambda': 0.4573303711170018, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.9680773870803905}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 21:08:35,939] Trial 19 finished with value: 0.551251552844208 and parameters: {'eta': 0.10668918721738457, 'max_depth': 7, 'min_child_weight': 1.8745884439369167, 'subsample': 0.8075036133495849, 'colsample_bytree': 0.9950269250521316, 'colsample_bylevel': 0.570042007618262, 'colsample_bynode': 0.7591648261818684, 'gamma': 4.386865359639777, 'alpha': 0.04644271066988433, 'lambda': 0.01875606240100739, 'max_delta_step': 7, 'sampling_method': 'uniform'}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 21:11:28,509] Trial 20 finished with value: 0.5447733333474648 and parameters: {'eta': 0.01096593088705573, 'max_depth': 4, 'min_child_weight': 7.460397249880677, 'subsample': 0.8663049230725239, 'colsample_bytree': 0.8004517497872508, 'colsample_bylevel': 0.7241165423439415, 'colsample_bynode': 0.5861754487840368, 'gamma': 3.9153679991983017, 'alpha': 7.459659730246588e-08, 'lambda': 9.148633307319965, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5137646053321034}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 21:12:20,805] Trial 21 finished with value: 0.5444887926936728 and parameters: {'eta': 0.04167478940229854, 'max_depth': 4, 'min_child_weight': 2.625889673736123, 'subsample': 0.6485932895864022, 'colsample_bytree': 0.8995611570434016, 'colsample_bylevel': 0.7355669780352384, 'colsample_bynode': 0.7023656151740104, 'gamma': 2.417301992677045, 'alpha': 2.739571416342832e-07, 'lambda': 2.372636925852692e-08, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6672350811833896}. Best is trial 1 with value: 0.5437545952290681.
+
+[I 2025-09-29 21:15:40,054] Trial 22 finished with value: 0.5428337864574193 and parameters: {'eta': 0.010834007022785381, 'max_depth': 5, 'min_child_weight': 4.8520305836169335, 'subsample': 0.6545697894448673, 'colsample_bytree': 0.865455651151708, 'colsample_bylevel': 0.7327181128390307, 'colsample_bynode': 0.7149165609309821, 'gamma': 2.2053158547189873, 'alpha': 2.4851339012916163e-07, 'lambda': 2.1129345017356632e-08, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6450503255056388}. Best is trial 22 with value: 0.5428337864574193.
+
+[I 2025-09-29 21:19:50,012] Trial 23 finished with value: 0.5421797728393651 and parameters: {'eta': 0.010049204252590977, 'max_depth': 5, 'min_child_weight': 4.562369656903534, 'subsample': 0.6523803163920211, 'colsample_bytree': 0.7754670183276373, 'colsample_bylevel': 0.6950321540927968, 'colsample_bynode': 0.697471851093408, 'gamma': 2.263838701376799, 'alpha': 5.289671088186298, 'lambda': 3.404020166580716e-05, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5535713380951153}. Best is trial 23 with value: 0.5421797728393651.
+
+[I 2025-09-29 21:23:31,701] Trial 24 finished with value: 0.542025099400426 and parameters: {'eta': 0.010219451718253442, 'max_depth': 5, 'min_child_weight': 4.832862064183034, 'subsample': 0.64005030902351, 'colsample_bytree': 0.7298356408716007, 'colsample_bylevel': 0.7047111992945206, 'colsample_bynode': 0.7389128700194534, 'gamma': 2.0624737889838656, 'alpha': 2.3024546636011998e-07, 'lambda': 3.674147671519685e-05, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5477051347886723}. Best is trial 24 with value: 0.542025099400426.
+
+[I 2025-09-29 21:27:48,320] Trial 25 finished with value: 0.5413849460830953 and parameters: {'eta': 0.010193463273957636, 'max_depth': 5, 'min_child_weight': 4.884246941587608, 'subsample': 0.6245999907252415, 'colsample_bytree': 0.712091272388385, 'colsample_bylevel': 0.7830742827037784, 'colsample_bynode': 0.7281928016221725, 'gamma': 1.8960881072144948, 'alpha': 4.8651099642799664, 'lambda': 5.740746631950046e-05, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.511016926820688}. Best is trial 25 with value: 0.5413849460830953.
+
+[I 2025-09-29 21:31:24,470] Trial 26 finished with value: 0.542552994799031 and parameters: {'eta': 0.014301498408270275, 'max_depth': 5, 'min_child_weight': 4.8764688360700275, 'subsample': 0.6144219858364004, 'colsample_bytree': 0.7142681859048565, 'colsample_bylevel': 0.7902772427035588, 'colsample_bynode': 0.7479336399863535, 'gamma': 0.9841635357737348, 'alpha': 9.742156921721683, 'lambda': 5.026788116138605e-05, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5081451194565136}. Best is trial 25 with value: 0.5413849460830953.
+
+[I 2025-09-29 21:35:46,745] Trial 27 finished with value: 0.5426321493234866 and parameters: {'eta': 0.01003597067697775, 'max_depth': 5, 'min_child_weight': 5.150255356620044, 'subsample': 0.6938909336629702, 'colsample_bytree': 0.7045005355351618, 'colsample_bylevel': 0.7754332958798598, 'colsample_bynode': 0.8038957902180007, 'gamma': 2.0047020746880553, 'alpha': 7.606046376072818, 'lambda': 0.0011232423909781624, 'max_delta_step': 6, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5676826782889361}. Best is trial 25 with value: 0.5413849460830953.
+
+[I 2025-09-29 21:38:32,893] Trial 28 finished with value: 0.5428516923347944 and parameters: {'eta': 0.013331665190980698, 'max_depth': 5, 'min_child_weight': 4.434844704380323, 'subsample': 0.6212366179044453, 'colsample_bytree': 0.7679360271055928, 'colsample_bylevel': 0.617683261540186, 'colsample_bynode': 0.843229628769903, 'gamma': 2.777933275838028, 'alpha': 2.7520189906886126, 'lambda': 0.002398960466593059, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5660841385785126}. Best is trial 25 with value: 0.5413849460830953.
+
+[I 2025-09-29 21:40:29,325] Trial 29 finished with value: 0.542921159454039 and parameters: {'eta': 0.0176858957737735, 'max_depth': 4, 'min_child_weight': 5.753466202364638, 'subsample': 0.5413955540984, 'colsample_bytree': 0.7085884491872425, 'colsample_bylevel': 0.6950645235588865, 'colsample_bynode': 0.6023653798617761, 'gamma': 0.784205885373471, 'alpha': 0.0050829628217938915, 'lambda': 6.468601789782333e-05, 'max_delta_step': 6, 'sampling_method': 'gradient_based', 'subsample_gb': 0.7026922555478119}. Best is trial 25 with value: 0.5413849460830953.
+
+[I 2025-09-29 21:43:57,684] Trial 30 finished with value: 0.5409917829478934 and parameters: {'eta': 0.011970286688314132, 'max_depth': 5, 'min_child_weight': 7.314575052177156, 'subsample': 0.7680847656856515, 'colsample_bytree': 0.7855770099114818, 'colsample_bylevel': 0.6217091298143361, 'colsample_bynode': 0.768074220371554, 'gamma': 1.8537151279530344, 'alpha': 0.0001975944768855605, 'lambda': 1.7978404972616496e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5414403310742756}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 21:47:16,264] Trial 31 finished with value: 0.5416975522735068 and parameters: {'eta': 0.011862795763331865, 'max_depth': 5, 'min_child_weight': 7.494905567298692, 'subsample': 0.7658824968816924, 'colsample_bytree': 0.7901332302982156, 'colsample_bylevel': 0.6134923868822042, 'colsample_bynode': 0.7700472005795816, 'gamma': 1.7886993072609219, 'alpha': 0.00015500939029127728, 'lambda': 3.277480906504277e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5498564216393756}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 21:50:54,671] Trial 32 finished with value: 0.541486916032842 and parameters: {'eta': 0.013218392144997496, 'max_depth': 6, 'min_child_weight': 7.777052701569407, 'subsample': 0.7712318188790617, 'colsample_bytree': 0.7378703984005303, 'colsample_bylevel': 0.6147603889618589, 'colsample_bynode': 0.7787618318492255, 'gamma': 1.8156128133846536, 'alpha': 0.00010220002455699273, 'lambda': 7.9243574121931e-06, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.507576116233905}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 21:54:18,001] Trial 33 finished with value: 0.5423636731463766 and parameters: {'eta': 0.013343018895005124, 'max_depth': 6, 'min_child_weight': 7.918589579548797, 'subsample': 0.7662011971664795, 'colsample_bytree': 0.8502592676328158, 'colsample_bylevel': 0.6139769613137875, 'colsample_bynode': 0.7814654091753098, 'gamma': 1.7912095899973957, 'alpha': 0.0001224602563182359, 'lambda': 7.2911312786678005e-06, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5197773811216386}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 21:56:24,942] Trial 34 finished with value: 0.5416365426285916 and parameters: {'eta': 0.017556856639476093, 'max_depth': 4, 'min_child_weight': 7.426250492660518, 'subsample': 0.8341063599715899, 'colsample_bytree': 0.7941694213444297, 'colsample_bylevel': 0.592810811948682, 'colsample_bynode': 0.8408555948425869, 'gamma': 1.2456207604292813, 'alpha': 0.00029248078299778745, 'lambda': 5.493788328333673e-06, 'max_delta_step': 2, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6003601305747931}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 21:56:35,550] Trial 35 finished with value: 0.558987353246464 and parameters: {'eta': 0.29846999612469305, 'max_depth': 4, 'min_child_weight': 8.166050117582888, 'subsample': 0.8353331510618155, 'colsample_bytree': 0.6792170120452696, 'colsample_bylevel': 0.5859132294414829, 'colsample_bynode': 0.8484958454750339, 'gamma': 1.1427262340705657, 'alpha': 0.0007345564742179182, 'lambda': 6.049279010854325e-06, 'max_delta_step': 2, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5969807408306976}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 21:58:43,875] Trial 36 finished with value: 0.5425755162368399 and parameters: {'eta': 0.016644833593930295, 'max_depth': 4, 'min_child_weight': 7.123495434260266, 'subsample': 0.8313028339581058, 'colsample_bytree': 0.7513090089626546, 'colsample_bylevel': 0.6461573962746625, 'colsample_bynode': 0.8240463822676142, 'gamma': 0.05459974696855241, 'alpha': 1.8391878208793966e-05, 'lambda': 0.00015391269135050592, 'max_delta_step': 2, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5086913378337202}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:01:33,972] Trial 37 finished with value: 0.5431794263860779 and parameters: {'eta': 0.01788928243173325, 'max_depth': 6, 'min_child_weight': 8.745854675561265, 'subsample': 0.8776823665447868, 'colsample_bytree': 0.6442342626760726, 'colsample_bylevel': 0.5839233474710033, 'colsample_bynode': 0.875852202854247, 'gamma': 0.46003905954349955, 'alpha': 0.00952330676978916, 'lambda': 9.803917310807501e-08, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.7132365687176985}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:06:14,575] Trial 38 finished with value: 0.5446081101041115 and parameters: {'eta': 0.013206329854672254, 'max_depth': 8, 'min_child_weight': 6.4930922510545965, 'subsample': 0.7789666691272791, 'colsample_bytree': 0.6874684136284372, 'colsample_bylevel': 0.7641265215156098, 'colsample_bynode': 0.9002217089272051, 'gamma': 2.836265856874256, 'alpha': 0.0017711693593904225, 'lambda': 1.3662032181862903e-05, 'max_delta_step': 0, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5898656652501973}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:07:12,177] Trial 39 finished with value: 0.5432686314332646 and parameters: {'eta': 0.043786524761669866, 'max_depth': 4, 'min_child_weight': 7.8890687200566045, 'subsample': 0.8287206831921831, 'colsample_bytree': 0.6261271086752085, 'colsample_bylevel': 0.8157959804260495, 'colsample_bynode': 0.8304744770669953, 'gamma': 1.2636993348761765, 'alpha': 0.00025117964857351144, 'lambda': 1.2340509142216802e-07, 'max_delta_step': 2, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6265908991062092}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:09:46,173] Trial 40 finished with value: 0.5427649186003982 and parameters: {'eta': 0.01894680746931562, 'max_depth': 6, 'min_child_weight': 7.03234560328575, 'subsample': 0.7456614917116154, 'colsample_bytree': 0.8680785194058825, 'colsample_bylevel': 0.5210702551965909, 'colsample_bynode': 0.7298503549192097, 'gamma': 1.6608633847941126, 'alpha': 0.018592881221614375, 'lambda': 2.8538023388998805e-06, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5006681140461671}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:13:03,629] Trial 41 finished with value: 0.5413112035637073 and parameters: {'eta': 0.012340435642240471, 'max_depth': 5, 'min_child_weight': 7.433327661737172, 'subsample': 0.7841697675464533, 'colsample_bytree': 0.802818400028848, 'colsample_bylevel': 0.6403256129196763, 'colsample_bynode': 0.7830233228793365, 'gamma': 1.6672120993535848, 'alpha': 0.00016809178092959498, 'lambda': 1.6065991862264375e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5413238748499865}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:16:17,417] Trial 42 finished with value: 0.5430241681213832 and parameters: {'eta': 0.014960948894853245, 'max_depth': 6, 'min_child_weight': 6.070619173817408, 'subsample': 0.8055835669315011, 'colsample_bytree': 0.8275839926415499, 'colsample_bylevel': 0.6424524902478744, 'colsample_bynode': 0.6773499713576355, 'gamma': 1.533610719684143, 'alpha': 0.0004838748235188677, 'lambda': 1.2143585400077609e-05, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5416957677781558}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:18:09,735] Trial 43 finished with value: 0.542472548605525 and parameters: {'eta': 0.02227518951053755, 'max_depth': 5, 'min_child_weight': 6.712914281491395, 'subsample': 0.8538876608997958, 'colsample_bytree': 0.7375052499559395, 'colsample_bylevel': 0.5962095249081718, 'colsample_bynode': 0.7873408778452018, 'gamma': 1.1565508968497373, 'alpha': 6.086406868777526e-05, 'lambda': 0.00015431180208032828, 'max_delta_step': 1, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5944865501825702}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:22:37,581] Trial 44 finished with value: 0.54250730518967 and parameters: {'eta': 0.012286165436631595, 'max_depth': 7, 'min_child_weight': 8.291910692274353, 'subsample': 0.782843523594759, 'colsample_bytree': 0.7893642865774178, 'colsample_bylevel': 0.6663894138954662, 'colsample_bynode': 0.870098779508723, 'gamma': 2.0890005875492785, 'alpha': 1.568943535732718e-05, 'lambda': 3.884449716822614e-06, 'max_delta_step': 1, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5360639279423018}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:24:46,572] Trial 45 finished with value: 0.5427900278540008 and parameters: {'eta': 0.015237682930376022, 'max_depth': 4, 'min_child_weight': 5.528967826166298, 'subsample': 0.6909977921683551, 'colsample_bytree': 0.7649961091229645, 'colsample_bylevel': 0.5409976881519715, 'colsample_bynode': 0.7981662603003118, 'gamma': 2.435508084530234, 'alpha': 7.449561875422911e-05, 'lambda': 0.0011856755588660626, 'max_delta_step': 2, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5779393858298065}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:27:56,825] Trial 46 finished with value: 0.5417579612252141 and parameters: {'eta': 0.012191361513464746, 'max_depth': 5, 'min_child_weight': 7.312573993757842, 'subsample': 0.9091850449274488, 'colsample_bytree': 0.8946006755354554, 'colsample_bylevel': 0.6390366977282527, 'colsample_bynode': 0.7259971683679716, 'gamma': 1.3713791464509666, 'alpha': 0.0015849320919468584, 'lambda': 5.593699080633225e-07, 'max_delta_step': 0, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6188565323378208}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:29:59,913] Trial 47 finished with value: 0.5437874920031256 and parameters: {'eta': 0.02436690838489027, 'max_depth': 6, 'min_child_weight': 8.878748948124656, 'subsample': 0.7420842985114032, 'colsample_bytree': 0.8106998737180215, 'colsample_bylevel': 0.6838855509694759, 'colsample_bynode': 0.7698696599620887, 'gamma': 0.5979268653302137, 'alpha': 9.19174599509065e-06, 'lambda': 9.601802400469474e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5316434101074429}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:31:24,267] Trial 48 finished with value: 0.5425258865191352 and parameters: {'eta': 0.027506407759924974, 'max_depth': 4, 'min_child_weight': 7.97057709009618, 'subsample': 0.7220673314438766, 'colsample_bytree': 0.9367019474659929, 'colsample_bylevel': 0.5568008285838727, 'colsample_bynode': 0.8190229194639402, 'gamma': 1.6368293429174319, 'alpha': 0.0002645115316047727, 'lambda': 0.0004706549415704799, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5736413714269093}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:33:51,634] Trial 49 finished with value: 0.5438570959193025 and parameters: {'eta': 0.019702049314591803, 'max_depth': 6, 'min_child_weight': 7.681309395296634, 'subsample': 0.6859504641432385, 'colsample_bytree': 0.844102840212455, 'colsample_bylevel': 0.5065652416026895, 'colsample_bynode': 0.8997102479675938, 'gamma': 1.8985590078796943, 'alpha': 3.3707119245770425e-05, 'lambda': 1.7324229614993552e-05, 'max_delta_step': 1, 'sampling_method': 'uniform'}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:37:46,815] Trial 50 finished with value: 0.5459268348100059 and parameters: {'eta': 0.015701907984609402, 'max_depth': 9, 'min_child_weight': 9.687340307278742, 'subsample': 0.7990693902189705, 'colsample_bytree': 0.7269106410663176, 'colsample_bylevel': 0.8725880377591912, 'colsample_bynode': 0.6754026992940004, 'gamma': 2.927589726729655, 'alpha': 0.002360601393878571, 'lambda': 1.9731296472306232e-06, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.881084967105348}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:41:07,687] Trial 51 finished with value: 0.541402200977922 and parameters: {'eta': 0.011889717856817722, 'max_depth': 5, 'min_child_weight': 7.5253738948847095, 'subsample': 0.7764338072338114, 'colsample_bytree': 0.7874827076612095, 'colsample_bylevel': 0.595557145178383, 'colsample_bynode': 0.7624049490095163, 'gamma': 1.7801988676586753, 'alpha': 0.00015532937285630413, 'lambda': 2.064734334031255e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5403107789985054}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:44:20,505] Trial 52 finished with value: 0.5422241200761702 and parameters: {'eta': 0.012168490000030896, 'max_depth': 5, 'min_child_weight': 6.032932852935769, 'subsample': 0.7922398215967503, 'colsample_bytree': 0.780992844890821, 'colsample_bylevel': 0.5997922849588608, 'colsample_bynode': 0.7607965703795742, 'gamma': 0.9861208346764648, 'alpha': 0.0003831289514349273, 'lambda': 8.62765152616828e-06, 'max_delta_step': 2, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5315328989436432}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:46:47,340] Trial 53 finished with value: 0.5413054171872577 and parameters: {'eta': 0.014805663850016788, 'max_depth': 5, 'min_child_weight': 8.54473171454864, 'subsample': 0.7661369843011302, 'colsample_bytree': 0.7563590014095992, 'colsample_bylevel': 0.6300127821498378, 'colsample_bynode': 0.8094808849130021, 'gamma': 2.273685561827767, 'alpha': 0.00015043581286587482, 'lambda': 8.002838694418475e-07, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5047824124425391}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:49:24,550] Trial 54 finished with value: 0.5416114362567951 and parameters: {'eta': 0.014233717004641053, 'max_depth': 5, 'min_child_weight': 8.48503293079342, 'subsample': 0.7302428179715672, 'colsample_bytree': 0.7512076381702064, 'colsample_bylevel': 0.6309245200577694, 'colsample_bynode': 0.8084353440212347, 'gamma': 2.5719018689638986, 'alpha': 8.451729092101646e-07, 'lambda': 1.2647421814196963e-07, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5010970951790434}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:53:40,346] Trial 55 finished with value: 0.5421431826406822 and parameters: {'eta': 0.011471104157454823, 'max_depth': 6, 'min_child_weight': 3.9161623956649545, 'subsample': 0.7638919392807036, 'colsample_bytree': 0.6877549140422577, 'colsample_bylevel': 0.5679407898434703, 'colsample_bynode': 0.7822276241740918, 'gamma': 2.2622113280988496, 'alpha': 0.0001185870567552647, 'lambda': 7.375514317865124e-07, 'max_delta_step': 4, 'sampling_method': 'uniform'}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:58:00,928] Trial 56 finished with value: 0.5420192637040634 and parameters: {'eta': 0.01336816124874628, 'max_depth': 7, 'min_child_weight': 8.983673296812544, 'subsample': 0.8172126575158429, 'colsample_bytree': 0.7553027406869876, 'colsample_bylevel': 0.6528089434300187, 'colsample_bynode': 0.7150985792258647, 'gamma': 1.6548695414439307, 'alpha': 0.3358836123905753, 'lambda': 0.00029375204091753817, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5318820270164648}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 22:59:20,622] Trial 57 finished with value: 0.5474824321864805 and parameters: {'eta': 0.020245983830560494, 'max_depth': 5, 'min_child_weight': 9.329949563575779, 'subsample': 0.7603221438783272, 'colsample_bytree': 0.8164791161764021, 'colsample_bylevel': 0.6683136091442227, 'colsample_bynode': 0.7489345765019653, 'gamma': 4.982672034634055, 'alpha': 8.54503126130066e-06, 'lambda': 2.0169161360702635e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5569808970621833}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:03:38,167] Trial 58 finished with value: 0.5414735975528987 and parameters: {'eta': 0.011108031628319916, 'max_depth': 6, 'min_child_weight': 6.737222370027255, 'subsample': 0.7052904776145279, 'colsample_bytree': 0.6559077492869703, 'colsample_bylevel': 0.8102912795235158, 'colsample_bynode': 0.652369326647307, 'gamma': 1.9188338190620429, 'alpha': 4.487776529213849e-05, 'lambda': 2.2021632129563114e-07, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5253191225780713}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:04:11,693] Trial 59 finished with value: 0.5482237404699152 and parameters: {'eta': 0.07785659917605767, 'max_depth': 5, 'min_child_weight': 6.581061319949207, 'subsample': 0.6876172437773023, 'colsample_bytree': 0.6251550435099972, 'colsample_bylevel': 0.8235148252968845, 'colsample_bynode': 0.6499827191512216, 'gamma': 2.1223100845441785, 'alpha': 2.8211869749188487e-05, 'lambda': 5.0600304475814386e-08, 'max_delta_step': 6, 'sampling_method': 'uniform'}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:07:56,309] Trial 60 finished with value: 0.5410824490406616 and parameters: {'eta': 0.010012018048142385, 'max_depth': 5, 'min_child_weight': 7.150992263490186, 'subsample': 0.7332405947871464, 'colsample_bytree': 0.6563462460758005, 'colsample_bylevel': 0.7492323236339937, 'colsample_bynode': 0.5521534661047176, 'gamma': 2.314686702214422, 'alpha': 0.0010366357879337028, 'lambda': 2.7069247567548657e-07, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6438090032359131}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:11:07,058] Trial 61 finished with value: 0.5420722801720996 and parameters: {'eta': 0.011193958801211957, 'max_depth': 5, 'min_child_weight': 6.973292779801683, 'subsample': 0.707731531368344, 'colsample_bytree': 0.6527526274055898, 'colsample_bylevel': 0.7889291421767052, 'colsample_bynode': 0.5346828988042751, 'gamma': 2.4357655898097494, 'alpha': 0.0008958401335325345, 'lambda': 3.503621330099519e-07, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.659290683082398}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:14:51,600] Trial 62 finished with value: 0.5415217396495559 and parameters: {'eta': 0.01002647482998977, 'max_depth': 5, 'min_child_weight': 7.1518721492599004, 'subsample': 0.7419497370677459, 'colsample_bytree': 0.5477355149361156, 'colsample_bylevel': 0.8081980712901518, 'colsample_bynode': 0.5778784042334782, 'gamma': 2.634304116543266, 'alpha': 4.398696416672539e-05, 'lambda': 2.512573305969782e-07, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5238113989587408}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:17:08,031] Trial 63 finished with value: 0.542019511139858 and parameters: {'eta': 0.015679615128662363, 'max_depth': 5, 'min_child_weight': 6.319513923573753, 'subsample': 0.7266674411296745, 'colsample_bytree': 0.607912937714061, 'colsample_bylevel': 0.8404172972920552, 'colsample_bynode': 0.6290993666288283, 'gamma': 2.3139697835038207, 'alpha': 4.218777138281848e-06, 'lambda': 2.6214537533629257e-06, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.7491474308890889}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:21:19,729] Trial 64 finished with value: 0.5425378116201733 and parameters: {'eta': 0.011161607588992897, 'max_depth': 6, 'min_child_weight': 5.273748628177674, 'subsample': 0.6701281038855068, 'colsample_bytree': 0.6642713823113028, 'colsample_bylevel': 0.7564406268364122, 'colsample_bynode': 0.5619965839188027, 'gamma': 1.9690847221064338, 'alpha': 0.001165855166665741, 'lambda': 4.7541694203784664e-08, 'max_delta_step': 6, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5712933145154271}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:25:18,742] Trial 65 finished with value: 0.5424796783597996 and parameters: {'eta': 0.0122574557531141, 'max_depth': 6, 'min_child_weight': 5.832915318489076, 'subsample': 0.7898535353874296, 'colsample_bytree': 0.7000358901939212, 'colsample_bylevel': 0.9043390635537417, 'colsample_bynode': 0.6171450558877101, 'gamma': 1.4968349241603673, 'alpha': 8.116002906271792e-07, 'lambda': 1.0942124645955558e-06, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5520334512815289}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:27:52,394] Trial 66 finished with value: 0.54406217691262 and parameters: {'eta': 0.011075745740674348, 'max_depth': 4, 'min_child_weight': 8.3109117696078, 'subsample': 0.674163203709314, 'colsample_bytree': 0.7246511463734091, 'colsample_bylevel': 0.7362623613512462, 'colsample_bynode': 0.6660502566930501, 'gamma': 3.108070353412935, 'alpha': 0.15314926101338455, 'lambda': 1.9486641351964178e-07, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6964027711704718}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:30:34,450] Trial 67 finished with value: 0.5418665397288521 and parameters: {'eta': 0.014347630791873343, 'max_depth': 5, 'min_child_weight': 6.81674132739807, 'subsample': 0.7029748730420889, 'colsample_bytree': 0.646321756564151, 'colsample_bylevel': 0.7157095133812854, 'colsample_bynode': 0.685724429570803, 'gamma': 1.9620442694705473, 'alpha': 0.0034711152648561868, 'lambda': 1.1648421834101078e-06, 'max_delta_step': 7, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6209006900636901}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:32:43,886] Trial 68 finished with value: 0.5425592323071438 and parameters: {'eta': 0.016070676699000676, 'max_depth': 5, 'min_child_weight': 8.575726953261666, 'subsample': 0.5836650422692877, 'colsample_bytree': 0.8067402527231512, 'colsample_bylevel': 0.8471752164269407, 'colsample_bynode': 0.7178105413424477, 'gamma': 2.6874287554661276, 'alpha': 0.00017275425422493123, 'lambda': 0.00010276578681894422, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.519097525540719}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:36:38,310] Trial 69 finished with value: 0.5425137762940364 and parameters: {'eta': 0.010765897601087619, 'max_depth': 6, 'min_child_weight': 7.602300135685876, 'subsample': 0.6274926779380048, 'colsample_bytree': 0.5654067871595853, 'colsample_bylevel': 0.8010960634815689, 'colsample_bynode': 0.6998132895009381, 'gamma': 2.1701430376357016, 'alpha': 1.0015225081811664e-08, 'lambda': 1.3078439065644755e-08, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.9959631110905056}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:39:14,630] Trial 70 finished with value: 0.542314175473362 and parameters: {'eta': 0.013274483972044181, 'max_depth': 4, 'min_child_weight': 8.025187355337684, 'subsample': 0.8522940649685516, 'colsample_bytree': 0.7154551422110993, 'colsample_bylevel': 0.8831964767447655, 'colsample_bynode': 0.736235238742914, 'gamma': 1.7786284690729697, 'alpha': 0.0006137975161075094, 'lambda': 2.6047415906297842e-05, 'max_delta_step': 5, 'sampling_method': 'uniform'}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:42:56,386] Trial 71 finished with value: 0.5419453616935902 and parameters: {'eta': 0.012642579488508481, 'max_depth': 6, 'min_child_weight': 7.710712167055261, 'subsample': 0.7738334681690386, 'colsample_bytree': 0.7740014209141801, 'colsample_bylevel': 0.6155247002403335, 'colsample_bynode': 0.769785858140607, 'gamma': 1.815632932616539, 'alpha': 6.503452583967748e-05, 'lambda': 6.558611531113199e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5015240013999563}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:48:51,236] Trial 72 finished with value: 0.543393523560472 and parameters: {'eta': 0.010046317232868161, 'max_depth': 7, 'min_child_weight': 7.336514454742288, 'subsample': 0.7528903319943608, 'colsample_bytree': 0.7415231831109279, 'colsample_bylevel': 0.601646457759315, 'colsample_bynode': 0.7909798920551412, 'gamma': 1.375740045420462, 'alpha': 0.00010688866620414573, 'lambda': 4.077496447728351e-06, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5507901299770885}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:51:37,957] Trial 73 finished with value: 0.5426887077509189 and parameters: {'eta': 0.01391488761199136, 'max_depth': 5, 'min_child_weight': 7.769922829997925, 'subsample': 0.7319250486078893, 'colsample_bytree': 0.8353187022371571, 'colsample_bylevel': 0.6849830552951409, 'colsample_bynode': 0.9954206302638228, 'gamma': 1.691929365177808, 'alpha': 1.8438571549938327e-05, 'lambda': 1.6754670327749713e-06, 'max_delta_step': 2, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5215775329440183}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:55:40,404] Trial 74 finished with value: 0.5415828674988967 and parameters: {'eta': 0.011679049623824376, 'max_depth': 6, 'min_child_weight': 6.739848576221828, 'subsample': 0.8164326869835071, 'colsample_bytree': 0.669084655259864, 'colsample_bylevel': 0.6304715582173562, 'colsample_bynode': 0.5182867821132425, 'gamma': 2.370199255687874, 'alpha': 0.9504278183025436, 'lambda': 9.056851339269642e-06, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5826024191591437}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-29 23:58:03,731] Trial 75 finished with value: 0.5418565749896042 and parameters: {'eta': 0.0168017990331353, 'max_depth': 5, 'min_child_weight': 7.231103072389571, 'subsample': 0.7804816438034136, 'colsample_bytree': 0.760420329583059, 'colsample_bylevel': 0.5728069076415054, 'colsample_bynode': 0.7628155707908998, 'gamma': 2.0197841367480773, 'alpha': 3.3773743527113675e-08, 'lambda': 6.825542389396014e-08, 'max_delta_step': 2, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5404643870688727}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:01:20,920] Trial 76 finished with value: 0.5419371174156764 and parameters: {'eta': 0.01462015246840994, 'max_depth': 6, 'min_child_weight': 8.133717694018873, 'subsample': 0.7502530286425472, 'colsample_bytree': 0.692534347342739, 'colsample_bylevel': 0.5405425456265772, 'colsample_bynode': 0.8048335387736156, 'gamma': 1.5555573720797666, 'alpha': 0.0003933221894791044, 'lambda': 4.3153182612882306e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5652773651525637}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:03:18,248] Trial 77 finished with value: 0.5427942854851666 and parameters: {'eta': 0.0191996730040988, 'max_depth': 5, 'min_child_weight': 6.345727203317211, 'subsample': 0.772171174900025, 'colsample_bytree': 0.7870990285593414, 'colsample_bylevel': 0.7712355791794787, 'colsample_bynode': 0.7469155232663494, 'gamma': 2.2030670806891823, 'alpha': 0.00021062773859045384, 'lambda': 4.645382369414578e-07, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5213260611419106}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:03:34,339] Trial 78 finished with value: 0.5502865852699081 and parameters: {'eta': 0.18705594026561562, 'max_depth': 4, 'min_child_weight': 8.652599593701787, 'subsample': 0.8169191487063117, 'colsample_bytree': 0.7159020921441113, 'colsample_bylevel': 0.6539918139169295, 'colsample_bynode': 0.7809738395159291, 'gamma': 1.946757475379159, 'alpha': 0.011108219467844765, 'lambda': 2.3350613484884362e-07, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5167762104856478}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:07:30,618] Trial 79 finished with value: 0.5430537248004443 and parameters: {'eta': 0.013081273210148094, 'max_depth': 7, 'min_child_weight': 7.522880325301139, 'subsample': 0.5947942098039717, 'colsample_bytree': 0.6110141695898043, 'colsample_bylevel': 0.7414646887963108, 'colsample_bynode': 0.8612442910456406, 'gamma': 2.5053627006276957, 'alpha': 7.816446138134432e-05, 'lambda': 1.3500278208186646e-05, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5458322727728533}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:08:58,695] Trial 80 finished with value: 0.543865559525105 and parameters: {'eta': 0.033286637633136835, 'max_depth': 6, 'min_child_weight': 8.368546711205756, 'subsample': 0.5017570274171609, 'colsample_bytree': 0.7392373531494045, 'colsample_bylevel': 0.6068654206756902, 'colsample_bynode': 0.8337618641045006, 'gamma': 1.832917133596694, 'alpha': 1.115690201755577e-05, 'lambda': 0.00026682992713272433, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6060202151037932}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:12:34,334] Trial 81 finished with value: 0.5420802863770252 and parameters: {'eta': 0.010102384916033129, 'max_depth': 5, 'min_child_weight': 7.099190601546495, 'subsample': 0.7380582135560387, 'colsample_bytree': 0.5240690480996112, 'colsample_bylevel': 0.8193673174258927, 'colsample_bynode': 0.5895230092185393, 'gamma': 2.647278910103667, 'alpha': 4.657622582516373e-05, 'lambda': 1.9139106271563946e-07, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5262245157866999}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:15:49,189] Trial 82 finished with value: 0.5419928149729126 and parameters: {'eta': 0.0112727513820473, 'max_depth': 5, 'min_child_weight': 6.987253021067734, 'subsample': 0.7515830593411289, 'colsample_bytree': 0.558908078573973, 'colsample_bylevel': 0.8073849691885098, 'colsample_bynode': 0.5711637720546052, 'gamma': 2.9458922360913964, 'alpha': 3.6024638848219936e-05, 'lambda': 2.995989474003328e-07, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5120101981868058}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:19:34,678] Trial 83 finished with value: 0.5420453844656781 and parameters: {'eta': 0.010130610783370717, 'max_depth': 5, 'min_child_weight': 7.244016991239311, 'subsample': 0.7920871404097928, 'colsample_bytree': 0.8005495645820734, 'colsample_bylevel': 0.778084538436995, 'colsample_bynode': 0.814349924909244, 'gamma': 2.299080401852128, 'alpha': 2.319752794281993e-05, 'lambda': 5.871979861030408e-07, 'max_delta_step': 4, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5001187375379158}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:22:51,880] Trial 84 finished with value: 0.5411759475019233 and parameters: {'eta': 0.011907786120642454, 'max_depth': 5, 'min_child_weight': 6.563498462428395, 'subsample': 0.7161462546916543, 'colsample_bytree': 0.5814969818330809, 'colsample_bylevel': 0.9595811504221439, 'colsample_bynode': 0.5616491267256273, 'gamma': 2.131398691604832, 'alpha': 0.00010226858657508808, 'lambda': 6.271473767800001e-06, 'max_delta_step': 6, 'sampling_method': 'gradient_based', 'subsample_gb': 0.560136593586408}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:25:49,301] Trial 85 finished with value: 0.5416294428052821 and parameters: {'eta': 0.012261763761027413, 'max_depth': 4, 'min_child_weight': 6.630647273327701, 'subsample': 0.7185171575762717, 'colsample_bytree': 0.7706803613562172, 'colsample_bylevel': 0.9329261963774532, 'colsample_bynode': 0.6059107821911054, 'gamma': 1.6863256994628912, 'alpha': 0.00016458463005963734, 'lambda': 4.0847439300993256e-06, 'max_delta_step': 6, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5546354922698381}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:28:01,689] Trial 86 finished with value: 0.5422562190277386 and parameters: {'eta': 0.018070462056369117, 'max_depth': 5, 'min_child_weight': 5.9062472820217815, 'subsample': 0.7569723639651105, 'colsample_bytree': 0.6339073149717294, 'colsample_bylevel': 0.9493158511157795, 'colsample_bynode': 0.5563987237670595, 'gamma': 2.1047232367413287, 'alpha': 9.247755089340333e-05, 'lambda': 2.271902404352831e-05, 'max_delta_step': 6, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6426655150883103}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:31:18,427] Trial 87 finished with value: 0.543242017564018 and parameters: {'eta': 0.015013641482614519, 'max_depth': 6, 'min_child_weight': 5.544633043684109, 'subsample': 0.5515473780899316, 'colsample_bytree': 0.6799430734943448, 'colsample_bylevel': 0.9720909341703334, 'colsample_bynode': 0.5359090122183243, 'gamma': 1.4075370751695608, 'alpha': 0.0005403368303176716, 'lambda': 6.561708023112644e-06, 'max_delta_step': 7, 'sampling_method': 'gradient_based', 'subsample_gb': 0.8238255535933051}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:34:09,977] Trial 88 finished with value: 0.5423375087080108 and parameters: {'eta': 0.012832691143474934, 'max_depth': 5, 'min_child_weight': 5.238341267487785, 'subsample': 0.7027720778484878, 'colsample_bytree': 0.728759884163078, 'colsample_bylevel': 0.6270911682161144, 'colsample_bynode': 0.7565488487078946, 'gamma': 2.053599351185557, 'alpha': 0.00026157533400531565, 'lambda': 2.699411188610984e-06, 'max_delta_step': 2, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5817985767979935}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:37:33,445] Trial 89 finished with value: 0.5413234433568245 and parameters: {'eta': 0.01088064400985022, 'max_depth': 4, 'min_child_weight': 6.213944930400593, 'subsample': 0.6359869082272642, 'colsample_bytree': 0.5745762402690385, 'colsample_bylevel': 0.5835208778392673, 'colsample_bynode': 0.6405818722708841, 'gamma': 1.2275014799995152, 'alpha': 0.0012840098167718065, 'lambda': 5.6090478253284136e-05, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5349981796259691}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:40:19,659] Trial 90 finished with value: 0.5437622851157823 and parameters: {'eta': 0.011161068217515453, 'max_depth': 3, 'min_child_weight': 6.452377136301766, 'subsample': 0.6078565854737906, 'colsample_bytree': 0.57583635449225, 'colsample_bylevel': 0.5896075756220567, 'colsample_bynode': 0.6350855598075947, 'gamma': 1.003556278726734, 'alpha': 0.0012704294802604885, 'lambda': 0.00010851856724615106, 'max_delta_step': 6, 'sampling_method': 'uniform'}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:43:22,316] Trial 91 finished with value: 0.5428341820985223 and parameters: {'eta': 0.011828386360954282, 'max_depth': 3, 'min_child_weight': 6.879919714189328, 'subsample': 0.635947044545796, 'colsample_bytree': 0.5847611406747972, 'colsample_bylevel': 0.5655964979474293, 'colsample_bynode': 0.5234480695044663, 'gamma': 1.2723379450055008, 'alpha': 0.0038608146054919567, 'lambda': 7.053731154357596e-05, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5387448413115745}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:46:03,370] Trial 92 finished with value: 0.5419115240948342 and parameters: {'eta': 0.014125736262530119, 'max_depth': 4, 'min_child_weight': 6.080712226786198, 'subsample': 0.6747707959150094, 'colsample_bytree': 0.5365179778282918, 'colsample_bylevel': 0.5810554623308886, 'colsample_bynode': 0.6581873586790492, 'gamma': 1.5218881744208514, 'alpha': 0.00013462671763962106, 'lambda': 3.6343697684677576e-05, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5369902136953665}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:49:35,141] Trial 93 finished with value: 0.541311457541319 and parameters: {'eta': 0.010757393707038206, 'max_depth': 4, 'min_child_weight': 4.626215568868049, 'subsample': 0.6455984099702101, 'colsample_bytree': 0.6163607406558934, 'colsample_bylevel': 0.6785456613831846, 'colsample_bynode': 0.5089959944171896, 'gamma': 1.7657288786647702, 'alpha': 4.9135443520268005e-06, 'lambda': 1.4107376353013796e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5644768504781675}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:53:06,075] Trial 94 finished with value: 0.5417132676510041 and parameters: {'eta': 0.010642062653263297, 'max_depth': 4, 'min_child_weight': 4.191906868019756, 'subsample': 0.6122905811510877, 'colsample_bytree': 0.6137842258935884, 'colsample_bylevel': 0.7148180877356727, 'colsample_bynode': 0.5037219782861513, 'gamma': 1.1844736515788625, 'alpha': 5.360552309200215e-06, 'lambda': 1.3513518822668618e-05, 'max_delta_step': 7, 'sampling_method': 'gradient_based', 'subsample_gb': 0.565496923481821}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:56:00,809] Trial 95 finished with value: 0.542551217256961 and parameters: {'eta': 0.011867273166566421, 'max_depth': 3, 'min_child_weight': 4.582027171435891, 'subsample': 0.6461612179515657, 'colsample_bytree': 0.5953412806726224, 'colsample_bylevel': 0.6858772675036489, 'colsample_bynode': 0.5473401603704658, 'gamma': 1.905175584889791, 'alpha': 6.40639723511208e-07, 'lambda': 8.15040623946989e-07, 'max_delta_step': 6, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6068603163948415}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 00:56:37,789] Trial 96 finished with value: 0.5445899513945506 and parameters: {'eta': 0.07390536558960752, 'max_depth': 4, 'min_child_weight': 3.209827381575799, 'subsample': 0.6617017808440177, 'colsample_bytree': 0.638209219280768, 'colsample_bylevel': 0.651097946053674, 'colsample_bynode': 0.5088358318736866, 'gamma': 1.5911239821359204, 'alpha': 1.9673646133109643e-06, 'lambda': 4.854535080117647e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5607925465655382}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 01:00:00,754] Trial 97 finished with value: 0.5413135475605698 and parameters: {'eta': 0.010903990677807129, 'max_depth': 4, 'min_child_weight': 5.079321267429256, 'subsample': 0.600772759510586, 'colsample_bytree': 0.5708384142923285, 'colsample_bylevel': 0.6761228012624119, 'colsample_bynode': 0.5437642028489967, 'gamma': 2.1957775981949768, 'alpha': 2.7959349837558453e-06, 'lambda': 0.0006607863554119308, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6361777673589352}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 01:03:23,862] Trial 98 finished with value: 0.5415742650083942 and parameters: {'eta': 0.010770996632621198, 'max_depth': 4, 'min_child_weight': 5.085545053759212, 'subsample': 0.6364108771551122, 'colsample_bytree': 0.5803400701539543, 'colsample_bylevel': 0.6608261016215494, 'colsample_bynode': 0.5429121704169617, 'gamma': 2.194613108504695, 'alpha': 8.197511540041297e-08, 'lambda': 0.0006840133624318427, 'max_delta_step': 5, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5882183156959179}. Best is trial 30 with value: 0.5409917829478934.
+
+[I 2025-09-30 01:04:14,414] Trial 99 finished with value: 0.5441212073217357 and parameters: {'eta': 0.04697158772117282, 'max_depth': 3, 'min_child_weight': 4.673844737194836, 'subsample': 0.6180786078226257, 'colsample_bytree': 0.5685012284547701, 'colsample_bylevel': 0.7043210019457059, 'colsample_bynode': 0.5621996697952268, 'gamma': 1.730354755284605, 'alpha': 1.4998141720141865e-06, 'lambda': 0.00021152846023486205, 'max_delta_step': 9, 'sampling_method': 'gradient_based', 'subsample_gb': 0.6832351842276626}. Best is trial 30 with value: 0.5409917829478934.
+
+✅ Optimization completed in 267.80 minutes
+
+Best trial:
+  Score: 0.540992
+  Params: {'eta': 0.011970286688314132, 'max_depth': 5, 'min_child_weight': 7.314575052177156, 'subsample': 0.7680847656856515, 'colsample_bytree': 0.7855770099114818, 'colsample_bylevel': 0.6217091298143361, 'colsample_bynode': 0.768074220371554, 'gamma': 1.8537151279530344, 'alpha': 0.0001975944768855605, 'lambda': 1.7978404972616496e-05, 'max_delta_step': 3, 'sampling_method': 'gradient_based', 'subsample_gb': 0.5414403310742756}
+
+Ending Cell 8------------------------------------------
+Executing:  50%|█████     | 8/16 [4:27:50<7:08:15, 3211.90s/cell]Executing Cell 9---------------------------------------
+✅ Optimization results saved to ../outputs/034_optuna/optuna
+
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+✅ Optimization visualizations saved
+
+Ending Cell 10-----------------------------------------
+Executing:  62%|██████▎   | 10/16 [4:27:51<3:24:27, 2044.53s/cell]Executing Cell 11--------------------------------------
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+
+============================================================
+🚀 Training XGBoost with Best Parameters (GPU)
+============================================================
+
+Final Parameters:
+  objective: multi:softprob
+  eval_metric: mlogloss
+  num_class: 5
+  seed: 42
+  verbosity: 0
+  tree_method: gpu_hist
+  predictor: gpu_predictor
+  gpu_id: 0
+  enable_categorical: True
+  eta: 0.011970286688314132
+  max_depth: 5
+  min_child_weight: 7.314575052177156
+  subsample: 0.5414403310742756
+  colsample_bytree: 0.7855770099114818
+  colsample_bylevel: 0.6217091298143361
+  colsample_bynode: 0.768074220371554
+  gamma: 1.8537151279530344
+  alpha: 0.0001975944768855605
+  lambda: 1.7978404972616496e-05
+  max_delta_step: 3
+  sampling_method: gradient_based
+
+==================================================
+Fold 1/5
+==================================================
+Train: 25,797 samples
+Valid: 6,450 samples
+
+[0]	train-mlogloss:1.59290	valid-mlogloss:1.59331
+
+[100]	train-mlogloss:0.84999	valid-mlogloss:0.88121
+
+[200]	train-mlogloss:0.63354	valid-mlogloss:0.68807
+
+[300]	train-mlogloss:0.54273	valid-mlogloss:0.61800
+
+[400]	train-mlogloss:0.49250	valid-mlogloss:0.58758
+
+[500]	train-mlogloss:0.45950	valid-mlogloss:0.57248
+
+[600]	train-mlogloss:0.43511	valid-mlogloss:0.56401
+
+[700]	train-mlogloss:0.41474	valid-mlogloss:0.55901
+
+[800]	train-mlogloss:0.39718	valid-mlogloss:0.55589
+
+[900]	train-mlogloss:0.38113	valid-mlogloss:0.55366
+
+[1000]	train-mlogloss:0.36645	valid-mlogloss:0.55226
+
+[1100]	train-mlogloss:0.35287	valid-mlogloss:0.55121
+
+[1200]	train-mlogloss:0.34071	valid-mlogloss:0.55052
+
+[1300]	train-mlogloss:0.32993	valid-mlogloss:0.54995
+
+[1400]	train-mlogloss:0.32096	valid-mlogloss:0.54954
+
+[1500]	train-mlogloss:0.31369	valid-mlogloss:0.54924
+
+[1600]	train-mlogloss:0.30759	valid-mlogloss:0.54897
+
+[1700]	train-mlogloss:0.30150	valid-mlogloss:0.54886
+
+[1800]	train-mlogloss:0.29540	valid-mlogloss:0.54859
+
+[1900]	train-mlogloss:0.28968	valid-mlogloss:0.54851
+
+[2000]	train-mlogloss:0.28409	valid-mlogloss:0.54842
+
+[2100]	train-mlogloss:0.27887	valid-mlogloss:0.54836
+
+[2139]	train-mlogloss:0.27684	valid-mlogloss:0.54834
+
+Fold 1 - Valid LogLoss: 0.548345
+
+==================================================
+Fold 2/5
+==================================================
+Train: 25,797 samples
+Valid: 6,450 samples
+
+[0]	train-mlogloss:1.59292	valid-mlogloss:1.59338
+
+[100]	train-mlogloss:0.85167	valid-mlogloss:0.88311
+
+[200]	train-mlogloss:0.63341	valid-mlogloss:0.68610
+
+[300]	train-mlogloss:0.54351	valid-mlogloss:0.61485
+
+[400]	train-mlogloss:0.49351	valid-mlogloss:0.58280
+
+[500]	train-mlogloss:0.46056	valid-mlogloss:0.56648
+
+[600]	train-mlogloss:0.43576	valid-mlogloss:0.55722
+
+[700]	train-mlogloss:0.41529	valid-mlogloss:0.55150
+
+[800]	train-mlogloss:0.39742	valid-mlogloss:0.54767
+
+[900]	train-mlogloss:0.38168	valid-mlogloss:0.54530
+
+[1000]	train-mlogloss:0.36734	valid-mlogloss:0.54352
+
+[1100]	train-mlogloss:0.35436	valid-mlogloss:0.54231
+
+[1200]	train-mlogloss:0.34282	valid-mlogloss:0.54146
+
+[1300]	train-mlogloss:0.33167	valid-mlogloss:0.54074
+
+[1400]	train-mlogloss:0.32266	valid-mlogloss:0.54050
+
+[1500]	train-mlogloss:0.31489	valid-mlogloss:0.54031
+
+[1600]	train-mlogloss:0.30852	valid-mlogloss:0.54017
+
+[1700]	train-mlogloss:0.30215	valid-mlogloss:0.54000
+
+[1800]	train-mlogloss:0.29611	valid-mlogloss:0.53996
+
+[1900]	train-mlogloss:0.29037	valid-mlogloss:0.53976
+
+[2000]	train-mlogloss:0.28486	valid-mlogloss:0.53983
+
+[2015]	train-mlogloss:0.28410	valid-mlogloss:0.53980
+
+Fold 2 - Valid LogLoss: 0.539788
+
+==================================================
+Fold 3/5
+==================================================
+Train: 25,798 samples
+Valid: 6,449 samples
+
+[0]	train-mlogloss:1.59305	valid-mlogloss:1.59349
+
+[100]	train-mlogloss:0.84982	valid-mlogloss:0.88103
+
+[200]	train-mlogloss:0.63182	valid-mlogloss:0.68661
+
+[300]	train-mlogloss:0.54148	valid-mlogloss:0.61566
+
+[400]	train-mlogloss:0.49162	valid-mlogloss:0.58329
+
+[500]	train-mlogloss:0.45934	valid-mlogloss:0.56682
+
+[600]	train-mlogloss:0.43428	valid-mlogloss:0.55738
+
+[700]	train-mlogloss:0.41366	valid-mlogloss:0.55140
+
+[800]	train-mlogloss:0.39573	valid-mlogloss:0.54755
+
+[900]	train-mlogloss:0.37992	valid-mlogloss:0.54522
+
+[1000]	train-mlogloss:0.36572	valid-mlogloss:0.54362
+
+[1100]	train-mlogloss:0.35217	valid-mlogloss:0.54243
+
+[1200]	train-mlogloss:0.34092	valid-mlogloss:0.54174
+
+[1300]	train-mlogloss:0.32974	valid-mlogloss:0.54105
+
+[1400]	train-mlogloss:0.32115	valid-mlogloss:0.54069
+
+[1500]	train-mlogloss:0.31450	valid-mlogloss:0.54039
+
+[1600]	train-mlogloss:0.30819	valid-mlogloss:0.54016
+
+[1700]	train-mlogloss:0.30236	valid-mlogloss:0.53989
+
+[1800]	train-mlogloss:0.29657	valid-mlogloss:0.53977
+
+[1900]	train-mlogloss:0.29098	valid-mlogloss:0.53958
+
+[2000]	train-mlogloss:0.28549	valid-mlogloss:0.53966
+
+[2009]	train-mlogloss:0.28501	valid-mlogloss:0.53969
+
+Fold 3 - Valid LogLoss: 0.539698
+
+==================================================
+Fold 4/5
+==================================================
+Train: 25,798 samples
+Valid: 6,449 samples
+
+[0]	train-mlogloss:1.59293	valid-mlogloss:1.59318
+
+[100]	train-mlogloss:0.85402	valid-mlogloss:0.88162
+
+[200]	train-mlogloss:0.63633	valid-mlogloss:0.68606
+
+[300]	train-mlogloss:0.54481	valid-mlogloss:0.61427
+
+[400]	train-mlogloss:0.49461	valid-mlogloss:0.58222
+
+[500]	train-mlogloss:0.46157	valid-mlogloss:0.56563
+
+[600]	train-mlogloss:0.43675	valid-mlogloss:0.55571
+
+[700]	train-mlogloss:0.41657	valid-mlogloss:0.54969
+
+[800]	train-mlogloss:0.39900	valid-mlogloss:0.54592
+
+[900]	train-mlogloss:0.38343	valid-mlogloss:0.54347
+
+[1000]	train-mlogloss:0.36933	valid-mlogloss:0.54148
+
+[1100]	train-mlogloss:0.35641	valid-mlogloss:0.54036
+
+[1200]	train-mlogloss:0.34448	valid-mlogloss:0.53940
+
+[1300]	train-mlogloss:0.33389	valid-mlogloss:0.53888
+
+[1400]	train-mlogloss:0.32574	valid-mlogloss:0.53847
+
+[1500]	train-mlogloss:0.31912	valid-mlogloss:0.53817
+
+[1600]	train-mlogloss:0.31266	valid-mlogloss:0.53775
+
+[1700]	train-mlogloss:0.30653	valid-mlogloss:0.53745
+
+[1800]	train-mlogloss:0.30081	valid-mlogloss:0.53712
+
+[1900]	train-mlogloss:0.29503	valid-mlogloss:0.53705
+
+[2000]	train-mlogloss:0.28954	valid-mlogloss:0.53698
+
+[2100]	train-mlogloss:0.28411	valid-mlogloss:0.53694
+
+[2176]	train-mlogloss:0.28005	valid-mlogloss:0.53700
+
+Fold 4 - Valid LogLoss: 0.537002
+
+==================================================
+Fold 5/5
+==================================================
+Train: 25,798 samples
+Valid: 6,449 samples
+
+[0]	train-mlogloss:1.59317	valid-mlogloss:1.59349
+
+[100]	train-mlogloss:0.84964	valid-mlogloss:0.87738
+
+[200]	train-mlogloss:0.63402	valid-mlogloss:0.68374
+
+[300]	train-mlogloss:0.54280	valid-mlogloss:0.61238
+
+[400]	train-mlogloss:0.49270	valid-mlogloss:0.58091
+
+[500]	train-mlogloss:0.45953	valid-mlogloss:0.56526
+
+[600]	train-mlogloss:0.43486	valid-mlogloss:0.55648
+
+[700]	train-mlogloss:0.41389	valid-mlogloss:0.55098
+
+[800]	train-mlogloss:0.39633	valid-mlogloss:0.54756
+
+[900]	train-mlogloss:0.38054	valid-mlogloss:0.54532
+
+[1000]	train-mlogloss:0.36585	valid-mlogloss:0.54371
+
+[1100]	train-mlogloss:0.35243	valid-mlogloss:0.54278
+
+[1200]	train-mlogloss:0.34021	valid-mlogloss:0.54188
+
+[1300]	train-mlogloss:0.32976	valid-mlogloss:0.54135
+
+[1400]	train-mlogloss:0.32048	valid-mlogloss:0.54097
+
+[1500]	train-mlogloss:0.31330	valid-mlogloss:0.54069
+
+[1600]	train-mlogloss:0.30666	valid-mlogloss:0.54043
+
+[1700]	train-mlogloss:0.30048	valid-mlogloss:0.54019
+
+[1800]	train-mlogloss:0.29399	valid-mlogloss:0.54015
+
+[1866]	train-mlogloss:0.29024	valid-mlogloss:0.54007
+
+Fold 5 - Valid LogLoss: 0.540067
+
+============================================================
+🎯 CV Results
+============================================================
+CV LogLoss: 0.540980 (+/- 0.003846)
+OOF LogLoss: 0.540980
+  Fold 1: 0.548345
+  Fold 2: 0.539788
+  Fold 3: 0.539698
+  Fold 4: 0.537002
+  Fold 5: 0.540067
+
+Ending Cell 12-----------------------------------------
+Executing:  75%|███████▌  | 12/16 [4:31:33<1:32:14, 1383.71s/cell]Executing Cell 13--------------------------------------
+
+============================================================
+📊 Feature Importance Analysis
+============================================================
+
+Top 30 Important Features:
+  genre_noveltype_mean: 64.39
+  length_log: 53.10
+  genre_target_mean: 42.79
+  has_media_コミカライズ: 38.41
+  genre_target_std: 38.05
+  writer_target_mean: 36.98
+  has_numbers: 36.41
+  writer_target_bayesian: 34.88
+  has_pub_書籍化: 34.12
+  bert_full_genre_dim_460: 33.61
+  bert_full_genre_dim_166: 32.79
+  bert_full_genre_dim_580: 31.18
+  story_length: 24.07
+  has_r15_keyword: 23.21
+  genre: 23.15
+  title_length: 23.13
+  writer_consistency: 21.19
+  writer_vs_genre_diff: 20.64
+  writer_hit_rate: 20.17
+  bert_full_genre_dim_373: 20.06
+  biggenre_target_mean: 20.06
+  bert_full_genre_dim_449: 19.25
+  keyword_count: 18.93
+  noveltype: 18.59
+  bert_full_genre_dim_315: 18.42
+  bert_full_genre_dim_25: 18.41
+  writer_golden_performance: 18.04
+  writer_target_std: 17.49
+  writer_count: 16.92
+  bert_full_genre_dim_79: 16.90
+
+<Figure size 1600x600 with 2 Axes>
+
+✅ Feature importance saved
+
+Ending Cell 13-----------------------------------------
+Executing:  81%|████████▏ | 13/16 [4:31:34<55:36, 1112.27s/cell]  Executing Cell 14--------------------------------------
+
+============================================================
+📈 Prediction Distribution Analysis
+============================================================
+
+OOF Predicted Class Distribution:
+  Class 0: 18,974 (58.84%)
+  Class 1: 10,744 (33.32%)
+  Class 2: 1,532 (4.75%)
+  Class 3: 590 (1.83%)
+  Class 4: 407 (1.26%)
+
+Test Predicted Class Distribution:
+  Class 0: 4,842 (60.06%)
+  Class 1: 2,560 (31.75%)
+  Class 2: 412 (5.11%)
+  Class 3: 154 (1.91%)
+  Class 4: 94 (1.17%)
+
+Prediction Probability Statistics:
+
+Class 0:
+  OOF  - Mean: 0.5705, Std: 0.3876
+  Test - Mean: 0.5831, Std: 0.3948
+
+Class 1:
+  OOF  - Mean: 0.3106, Std: 0.2876
+  Test - Mean: 0.2988, Std: 0.2929
+
+Class 2:
+  OOF  - Mean: 0.0725, Std: 0.1380
+  Test - Mean: 0.0733, Std: 0.1423
+
+Class 3:
+  OOF  - Mean: 0.0325, Std: 0.0920
+  Test - Mean: 0.0329, Std: 0.0948
+
+Class 4:
+  OOF  - Mean: 0.0139, Std: 0.0868
+  Test - Mean: 0.0119, Std: 0.0761
+
+Ending Cell 14-----------------------------------------
+Executing Cell 15--------------------------------------
+
+============================================================
+💾 Saving Models and Predictions
+============================================================
+
+✅ Saved model fold 0 to ../outputs/034_optuna/models/xgb_fold0.json
+
+
+✅ Saved model fold 1 to ../outputs/034_optuna/models/xgb_fold1.json
+
+✅ Saved model fold 2 to ../outputs/034_optuna/models/xgb_fold2.json
+
+✅ Saved model fold 3 to ../outputs/034_optuna/models/xgb_fold3.json
+
+✅ Saved model fold 4 to ../outputs/034_optuna/models/xgb_fold4.json
+✅ Saved OOF predictions
+✅ Saved test predictions
+
+✅ Saved submission file
+
+Ending Cell 15-----------------------------------------
+Executing:  94%|█████████▍| 15/16 [4:31:35<11:52, 712.86s/cell] Executing Cell 16--------------------------------------
+
+✅ Experiment metadata saved
+
+Ending Cell 16-----------------------------------------
+Executing: 100%|██████████| 16/16 [4:31:35<00:00, 1018.47s/cell]
